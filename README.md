@@ -18,11 +18,11 @@ Then the author carries the drawing on past its foot. The foot also serves as a 
 
 That is the whole idea: one list, one diagram, one turn. No old page we have read lays these laws out this way.
 
-## A great book says no
+## What a great book says against it
 
 *Etz Chaim*, the main book of Isaac Luria's school, explains why there is a top and a bottom at all. It is speaking of the line of light that comes down from the Infinite, not of the ten places or of laws. The line touches the Infinite at its upper end only. If it drew from both ends, the book says, they would be "as heads equal to each other, and there would then be no above and below."
 
-The author's drawing has two heads, and that reason rules out a shape like it. We have not found a way around this. A reader who takes Luria as the last word can fairly stop here.
+The author's drawing has two heads. If they are equal and both draw at once, this passage rules it out. But the same book says elsewhere (39:15) that light returning from below gives ten more, with the crown at the foot, and that this light is weaker. Luzzatto, a later master, says that on the way back the foot becomes the crown (Opening 16). So a foot that turns into a head is in the old books. Two equal heads are not, as far as we have found. Neither page speaks of laws, and neither draws a second tree.
 
 ## What the turn does
 
@@ -52,10 +52,10 @@ Neither of these needs the second tree. Cordovero's way back, folded over the sa
 
 ## What else stands against it
 
-- **The layout may be simpler than it looks.** The Talmud lists the same laws in another order: courts, the Name, other gods, forbidden unions, bloodshed, stealing, and then the limb. Read its first six straight down the tree and you have the author's first six places.
+- **The Talmud has the same order.** Read straight down, the first six follow the Talmud's list (Sanhedrin 56a). The author had them in these places, with two still being weighed, before any of us noticed that. But the two sets of three already stood together in that list. We had also suggested the places of forbidden unions (from Leviticus 20:17) and bloodshed shortly before the author chose them, for a reason of their own: the sense of the two names, kindness and strength. And we had argued for the place of other gods. So the match is less surprising than it looks. Other old lists run differently.
 - **An old master put some of these laws elsewhere.** Moses de León explained many commandments by the tree in 1287. As one of us read him, he puts Jacob's sinew together with circumcision, and the limb under mercy, as part of his case against all cruelty to animals. The author does neither.
-- **The hidden place is an extra.** *Sefer Yetzirah* insists on ten and not eleven. The author's layout needs an eleventh.
-- **The list was trimmed.** Maimonides' account has the three prayers, and more laws in Egypt. The author's tree has no place for them.
+- **The hidden place is an extra.** Luria's school counts the crown or the hidden place among the ten, not both (*Etz Chaim* 23:8). Another page of the same book (23:5) says why the hidden place can be left out of the count: it is a soul with no vessel of its own. So a place that is there and not counted is in the old books. Setting a law at it is the author's step.
+- **The list was trimmed.** Maimonides' account has the three prayers, and more laws in Egypt. The author's tree has no place for them. One midrash (*Exodus Rabbah* 30:9) also skips them, but it skips Isaac's tithe as well.
 - **The pairs are easy to explain, and that is a warning.** Given almost any two laws, a person can find a sentence that joins them. So can we.
 - **The drawing persuades more than it should.** Wrapped round a globe, the tree makes handsome shapes. Those are facts about the drawing. They are not evidence about the laws.
 
@@ -65,10 +65,10 @@ We drew 238 passages from plain books of law and commentary, and they were judge
 
 ## What could break it
 
-None of these has been done.
+One of these has been done, one has been tried, and one is still open.
 
-1. **A book drawn by lot.** Take early works that explain commandments through the ten places, leave out any we already know, and pick one by chance. Two fresh readers, told nothing of the layout, note the place it gives to each law. Then count every way of dealing the author's places out among those laws, and see how many do at least as well. If a good share of them do, the layout is a matter of taste.
-2. **The tablets, dealt again.** Do the same count with the *Mekhilta*. If layouts made by chance land on one of its facings about as often, ours was luck.
+1. **A book drawn by lot.** Take early works that explain commandments through the ten places, leave out any we already know, and pick one by chance. Two fresh readers, told nothing of the layout, note the place it gives to each law. Then count every way of dealing the author's places out among those laws, and see how many do at least as well. If a good share of them do, the layout is a matter of taste. We tried three times and never reached a count. Twice we found no book we could use by our own rules. The third time we picked the book instead of drawing it, and one of the two readers did not pass the check we had set. So the test says nothing either way. The book itself does not help the layout. As our two readers read it (David ibn Zimra, *Metzudat David*), only circumcision stands where the author puts it, and five of the ten laws stand at the foot. We have checked only part of that reading against the pages.
+2. **The tablets, dealt again.** Done, by two of us apart. We counted every way of dealing the ten laws among the ten places. Taken exactly as we state it, with adultery standing for forbidden unions, 1 dealing in 45 does as well. But we saw the match before we fixed where to look. Counting the other places we would also have accepted, about 1 in 4 or 5 does. If adultery is not allowed to stand for forbidden unions, there is no match at all.
 3. **A learned reader.** We have read a shelf, not the tradition. Someone who knows these books may know the page that settles it, either way.
 
 ## Where it stands
@@ -80,8 +80,10 @@ What it offers is a question that stays with you. Why would a few laws be given 
 ## Where to look
 
 - The stages: Maimonides, *Laws of Kings* 9:1. The Talmud's list: Sanhedrin 56a.
-- The refusal: *Etz Chaim*, gate 1, branch 2.
+- Against two heads: *Etz Chaim*, gate 1, branch 2. The light that returns: the same, 39:15, and Luzzatto, *Kalach Pitchei Chokhmah*, Opening 16.
+- Counting the crown or the hidden place: *Etz Chaim* 23:5 and 23:8.
 - The way down and back: Cordovero, *Pardes Rimmonim* 15:1. The tablets and the two legs: the same, 23:12.
-- The covenant of tongue and flesh: *Sefer Yetzirah* 1:3. Ten and not eleven: 1:4.
+- The covenant of tongue and flesh: *Sefer Yetzirah* 1:3.
 - The facing commandments: *Mekhilta of Rabbi Ishmael*, Bachodesh 8.
 - De León: *Sefer ha-Rimmon*, edited by Elliot Wolfson, 1988. Read by one of us only.
+- The book we picked for the first test: David ibn Zimra, *Metzudat David*, Zolkiew 1862.
