@@ -50,9 +50,14 @@ Now the other side of it. The *Mekhilta* has five such facings, and the turn giv
 
 Neither of these needs the second tree. Cordovero's way back, folded over the same ten places, gives both. So they speak for the author's layout read with Cordovero's turn. They do not speak for the second tree.
 
+## A midrash with the same shape
+
+A midrash pictures the Torah walking like a noblewoman between guards, with judgments before her and judgments after her (*Exodus Rabbah* 30:3). The drawing, read out and back, goes courts, the whole Torah, courts. The midrash is speaking of the order of chapters in Exodus, not of a tree. The comparison was suggested by an outside AI.
+
 ## What else stands against it
 
 - **The Talmud has the same order.** Read straight down, the first six follow the Talmud's list (Sanhedrin 56a). The author had them in these places, with two still being weighed, before any of us noticed that. But the two sets of three already stood together in that list. We had also suggested the places of forbidden unions (from Leviticus 20:17) and bloodshed shortly before the author chose them, for a reason of their own: the sense of the two names, kindness and strength. And we had argued for the place of other gods. So the match is less surprising than it looks. Other old lists run differently.
+- **Cordovero's court is at the foot.** Cordovero says a court, with nothing added, is the foot of the tree (*Pardes Rimmonim* 23:2). Going down, that is against courts at the crown. Coming back, by his own rule, the crown is named for the foot (15:1). He does not join the two himself, and we found no court at the crown among his entries.
 - **An old master put some of these laws elsewhere.** Moses de León explained many commandments by the tree in 1287. As one of us read him, he puts Jacob's sinew together with circumcision, and the limb under mercy, as part of his case against all cruelty to animals. The author does neither.
 - **The hidden place is an extra.** Luria's school counts the crown or the hidden place among the ten, not both (*Etz Chaim* 23:8). Another page of the same book (23:5) says why the hidden place can be left out of the count: it is a soul with no vessel of its own. So a place that is there and not counted is in the old books. Setting a law at it is the author's step.
 - **The list was trimmed.** Maimonides' account has the three prayers, and more laws in Egypt. The author's tree has no place for them. One midrash (*Exodus Rabbah* 30:9) also skips them, but it skips Isaac's tithe as well.
